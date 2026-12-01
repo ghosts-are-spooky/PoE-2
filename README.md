@@ -19,7 +19,6 @@
 <summary>
 
 ### Maps (Waystones)
-
 </summary>
 
 - Waystones have a tier on them, tier 1-15 drop. Tier 16 can be got by corrupting a t15 map
@@ -39,7 +38,6 @@
 <summary>
 
 ### Tablets
-
 </summary>
 
 - Tablets drop from their associated content, e.g. killing monsters on a ritual alter can drop ritual tablets.
@@ -55,7 +53,6 @@
 <summary>
 
 ### Atlas passives
-
 </summary>
 
 - You get a talent tree for atlas passives. Get points by going into the fortress which spawns just north west of start, and doing maps there.
@@ -68,7 +65,6 @@
 <summary>
 
 ### Atlas masters
-
 </summary>
 
 3 masters unlocked via quests. 
@@ -85,7 +81,6 @@ Jado was most commonly used due to tablet effect talents. Would recommend focusi
 <summary>
 
 ### Additional content
-
 </summary>
 
 - Essences, monsters drop essence can be used for crafting, can get points to add more mods or corrupt. Not worth outside of start of a league, can just buy
@@ -105,14 +100,12 @@ Jado was most commonly used due to tablet effect talents. Would recommend focusi
 <summary>
 
 ## League mechanics
-
 </summary>
 
 <details>
 <summary>
 
 ### Ritual
-
 </summary>
 
 - Mechanic reward:
@@ -133,7 +126,6 @@ Jado was most commonly used due to tablet effect talents. Would recommend focusi
 <summary>
 
 ### Delirium
-
 </summary>
 
 - Mechanic reward:
@@ -151,7 +143,6 @@ Jado was most commonly used due to tablet effect talents. Would recommend focusi
 <summary>
 
 ### Abyss
-
 </summary>
 
 - Mechanic reward:
