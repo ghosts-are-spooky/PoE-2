@@ -1,0 +1,71 @@
+To sort/format still
+
+amulet regex skills t1 spirit
+"(4[7-9]|50)\(.*spi|\+3 to l" t1 spirit +3 levels
+"(4[7-9]|50)\(.*spi|\+([2-3]) to l" t1 spirit +2-3 levels
+
+Monster Pack Size: "m.+e:"
+
+Magic Monsters: "ma.+s:"
+
+Rare Monsters: "r.+s:"
+
+Item Rarity: "i.+ty:"
+
+Waystone Drop Chance: "w.+e:"
+
+expedition juice:
+"m rar.*([4-9].|\d..)%|r rar.*([1-9][5-9]|[2-9].|\d..)%"  "r ef.*([2-9].|\d..)%" "m rar.*([1-9][5-9]|[2-9].|\d..)%|r rar.*([4-9].|\d..)%"
+"m rar.*([2-9].|[3-9].|\d..)%"  "r ef.*([2-9].|\d..)%" "r rar.*([2-9].|[3-9].|\d..)%"
+"m rar.*([2-9][5-9]|[3-9].|\d..)%"  "r ef.*([2-9].|\d..)%" "r rar.*([2-9][5-9]|[3-9].|\d..)%"
+"m rar.*([3-9].|\d..)%"  "r ef.*([2-9].|\d..)%" "r rar.*([3-9].|\d..)%"
+
+"m rar.*(4[2-9]|[5-9].|\d..)%"  "r ef.*(2[7-9]|[3-9].|\d..)%" "r rar.*(4[2-9]|[5-9].|\d..)%"
+
+
+100+ waystone quant: 		
+"p c.*[1-9]..%"
+"p c.*[1-9][1-9].%"
+
+
+103 monster rarity
+"monster rarity: \+(1[0-9][0-9])"
+
+10%+ effectiveness to slam + corrupt:		
+"(r.+s: \+([1-9].|1..)%)" !corrupted
+
+30%+ effectiveness:		
+"(r.+s: \+([3-9].|1..)%)"
+
+70%+ effectiveness
+"(r.+s: \+([7-9].|1..)%)"
+
+
+"skills|spell skills|movement|increased spirit|quality"
+
+Frost Bomb > Contagion > Essence Drain (swap spark) 
+> pounce > orb of storms > Ember Fusillade
+
+Unleash > 
+Zenith 1 (ED) > Chain 1 (ED) >
+Overabundance 1 (orb) > Controlled Destruction (EF)
+
+Corrosion for Ravenous Swarm?
+
+Phys weps
+"\d+% i.+mov|ph.*da|\d (co|f|l).+da|ck spe"
+
+Caster / minion: 
+"minion skills|spell skills|movement"
+
+1-19 staff +# Skills > Damage gain as > % Inc Damage > Cast Speed > Crit
+19+ minion swap (talents too)
+sceptre: +# to level of all Minion Skills > Ally #% Inc Damage > Ally Crit Chance/Bonus
+shield > focus later
++minion helm | spirit body | skills amu
+
+
+https://mobalytics.gg/poe-2/profile/ds_lily/builds/varashta-djinn-sorceress-leveling-guide
+https://mobalytics.gg/poe-2/builds/djinn-sorceress-end-game
+
+
