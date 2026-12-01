@@ -1,8 +1,28 @@
-<details>
-<summary><b>poe2 endgame mechanics summary</b></summary>
+# Third Party Apps
 
 <details>
-<summary><b>Maps in General</b></summary>
+<summary>
+
+## Path of Building
+
+</summary>
+</details>
+
+
+
+# Endgame Mechanics tl;dr
+
+<details>
+<summary>
+
+## Generic Endgame mechanics
+</summary>
+
+<details>
+<summary>
+
+### Maps (Waystones)
+</summary>
 
 - Waystones have a tier on them, tier 1-15 drop. Tier 16 can be got by corrupting a t15 map
 - Tier of map changes the "area level" and "monster level".
@@ -15,9 +35,13 @@
 - Some mods are much harder than others for different builds, you can see all here and get a regex to highlight https://poe2.re/waystone
 
 </details>
+<!-- end Maps-->
 
 <details>
-<summary><b>Tablets</b></summary>
+<summary>
+
+### Tablets
+</summary>
 
 - Tablets drop from their associated content, e.g. killing monsters on a ritual alter can drop ritual tablets.
 - Tablets can have up to 4 modifiers (You must progress the atlas tree before you can add more than 2)
@@ -26,24 +50,66 @@
 - Some tablet mods are much rarer, and will sell high, people also buy unidified tablets and normal tablets with no mods for good amount.
 
 </details>
+<!-- end Tablets -->
 
 <details>
-<summary><b>Atlas passives</b></summary>
+<summary>
+
+### Atlas passives
+</summary>
 
 - You get a talent tree for atlas passives. Get points by going into the fortress which spawns just north west of start, and doing maps there.
-- Recommend taking something like this as prio - https://maxroll.gg/poe2/atlas-tree/dhd6uq0i, focus on shrines into irradiated tablets, into overseer tablets, middle wheel, bonuses on biomes, and then add points to the biomes you want to run. Biomes are displayed on atlas like Mountain, Desert etc.
+- Tree changing, changes tbc. Goal would be taking things for early power / unlocking any missing content, e.g. currently need passive for irradiated / overseer tablets to drop.
 
 </details>
+<!-- end Atlas passives -->
 
 <details>
-<summary><b>Atlas masters</b></summary>
+<summary>
 
-3 masters unlocked via quests. Doryani from corruption areas, first is south east of start. Hilda from killing some beasts (quickest to complete) and Jado from doing anomaly maps (clear maps nearby to unlock the big boss map). Jado was most commonly used, Hilda is still quite good, and can unlock her early (I would recommend getting her unlocked with 4 points before doing lots of maps)
+### Atlas masters
+</summary>
+
+3 masters unlocked via quests. 
+- Doryani from corruption areas, first is south east of start. Rest require more atlas exploring
+- Hilda from killing some beasts in marked nearby maps (quickest to complete)
+- Jado from doing the 4 unique anomaly maps. Requires some atlas exploring.
+
+Jado was most commonly used due to tablet effect talents. Would recommend focusing on one at start to use for start.
 
 </details>
+<!-- end Atlas masters -->
 
 <details>
-<summary><b>Ritual</b></summary>
+<summary>
+
+### Additional content
+</summary>
+
+- Essences, monsters drop essence can be used for crafting, can get points to add more mods or corrupt. Not worth outside of start of a league, can just buy
+- Strongboxes, spawn monsters, drop items. Different types have different rewards. Always do Cartographers, can avoid the rest unless you like them tbh. Points on tree to be able to add more mods with exalted orbs
+- Summoning circles - Spawn a boss, rewarding with bigger strategies, not super rewarding standalone
+- Rogue exiles - NPC characters that appear in maps, kill them for the uniques they have equipped.
+- Azmeri spirits - Would ignore them honestly. Unless you notice it's an ORANGE not yellow, then they just make monsters a bit harder more rewarding, but only really good when super strong super hard maps.
+- Shrines - give your character a temporary buff. Can be movespeed, xp gain, monsters explode on death, extra resistances etc.
+
+</details>
+<!-- end Additional content -->
+
+</details>
+<!-- end Endgame mechanics -->
+
+<details>
+<summary>
+
+## League mechanics
+</summary>
+
+<details>
+<summary>
+
+### Ritual
+</summary>
 
 - Mechanic reward:
     1. Omens - These are used primarily in crafting, but also some others e.g. reduce xp lost on death by 75%, refil your health and energy shield if you hit low life (33%). You right click them in inventory to activate. Some rare omens are used for crafting the best items and very expensive, these are only found in highest level maps
@@ -57,9 +123,13 @@
 - Good way to see lots of uniques, can be overwhelming of what is worth getting or not
 
 </details>
+<!-- end Ritual -->
 
 <details>
-<summary><b>Delirium</b></summary>
+<summary>
+
+### Delirium
+</summary>
 
 - Mechanic reward:
     1. Oils used to 'annoint' amulets, or to craft guaranteed mods on jewels, which lets you add a notable passive from the atlas, or special annoint only ones. Each notable uses 3 specific oils in a specific order (you can see what is needed on the passive tree or google). You unlock the bench to annoint by doing the quest line, and it's somewhere you can visit on the atlas.
@@ -70,9 +140,13 @@
 - The more "Delirius" the player/map is, the more toughness monsters have
 
 </details>
+<!-- end Delirium -->
 
 <details>
-<summary><b>Abyss</b></summary>
+<summary>
+
+### Abyss
+</summary>
 
 - Mechanic reward:
     1. Desecrated currencies. You use them on items, it then adds a green desecrated mod, you go to the well of souls and you get multiple choices of the modifier you want.
@@ -83,9 +157,14 @@
 - Lich can kill the pinnacle boss of Abyss to unlock the hidden ascendency Abyssal Lich FYI
 
 </details>
+<!-- end Abyss -->
 
 <details>
-<summary><b>Breach</b></summary>
+<summary>
+
+### Breach
+
+</summary>
 
 - Mechanic reward:
     1. Wombgifts, to craft currency, neck, ring, belts. Requires hiveblood (get from the mechanic) and 1 wombgift in the tree, there is a crafting tree for each one, unlocking points by crafting more of them. Would recommend to focus on currency first then necks > rings.
@@ -94,9 +173,14 @@
 - Fortresses do unlock, find way to middle, kill waves of monsters, escape then get big loot explosion. The fortresses mainly good for getting key for the boss, which can drop really powerful support gems.
 
 </details>
+<!-- end Breach -->
 
 <details>
-<summary><b>Vaal Temple</b></summary>
+<summary>
+
+### Vaal Temple
+
+</summary>
 
 - Mechanic reward:
     1. Boss farming for very rare, expensive supports.
@@ -105,17 +189,7 @@
 - Mechanic is quite complicated to be rewarding outside of doing boss rushing, has quite high set up to get worthwhile rewards, if interested would need to watch more in depth guides (make sure 0.5 patch)
 
 </details>
-
-<details>
-<summary><b>Additional content</b></summary>
-
-- Essences, monsters drop essence can be used for crafting, can get points to add more mods or corrupt. Not worth outside of start of a league, can just buy
-- Strongboxes, spawn monsters, drop items. Different types have different rewards. Always do Cartographers, can avoid the rest unless you like them tbh. Points on tree to be able to add more mods with exalted orbs
-- Summoning circles - Spawn a boss, rewarding with bigger strategies, not super rewarding standalone
-- Rogue exiles - NPC characters that appear in maps, kill them for the uniques they have equipped.
-- Azmeri spirits - Would ignore them honestly. Unless you notice it's an ORANGE not yellow, then they just make monsters a bit harder more rewarding, but only really good when super strong super hard maps.
-- Shrines - give your character a temporary buff. Can be movespeed, xp gain, monsters explode on death, extra resistances etc.
+<!-- end Vaal Temple -->
 
 </details>
-
-</details>
+<!-- end League mechanics -->
