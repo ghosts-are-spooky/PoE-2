@@ -1,8 +1,8 @@
-<details>
-<summary><b>poe2 endgame mechanics summary</b></summary>
+<details open>
+<summary><b>#poe2 endgame mechanics summary</b></summary>
 
 <details>
-<summary><b>Maps in General</b></summary>
+<summary><b>##Maps in General</b></summary>
 
 - Waystones have a tier on them, tier 1-15 drop. Tier 16 can be got by corrupting a t15 map
 - Tier of map changes the "area level" and "monster level".
@@ -17,7 +17,7 @@
 </details>
 
 <details>
-<summary><b>Tablets</b></summary>
+<summary><b>##Tablets</b></summary>
 
 - Tablets drop from their associated content, e.g. killing monsters on a ritual alter can drop ritual tablets.
 - Tablets can have up to 4 modifiers (You must progress the atlas tree before you can add more than 2)
@@ -28,7 +28,7 @@
 </details>
 
 <details>
-<summary><b>Atlas passives</b></summary>
+<summary><b>##Atlas passives</b></summary>
 
 - You get a talent tree for atlas passives. Get points by going into the fortress which spawns just north west of start, and doing maps there.
 - Recommend taking something like this as prio - https://maxroll.gg/poe2/atlas-tree/dhd6uq0i, focus on shrines into irradiated tablets, into overseer tablets, middle wheel, bonuses on biomes, and then add points to the biomes you want to run. Biomes are displayed on atlas like Mountain, Desert etc.
@@ -36,14 +36,14 @@
 </details>
 
 <details>
-<summary><b>Atlas masters</b></summary>
+<summary><b>##Atlas masters</b></summary>
 
 3 masters unlocked via quests. Doryani from corruption areas, first is south east of start. Hilda from killing some beasts (quickest to complete) and Jado from doing anomaly maps (clear maps nearby to unlock the big boss map). Jado was most commonly used, Hilda is still quite good, and can unlock her early (I would recommend getting her unlocked with 4 points before doing lots of maps)
 
 </details>
 
 <details>
-<summary><b>Ritual</b></summary>
+<summary><b>##Ritual</b></summary>
 
 - Mechanic reward:
     1. Omens - These are used primarily in crafting, but also some others e.g. reduce xp lost on death by 75%, refil your health and energy shield if you hit low life (33%). You right click them in inventory to activate. Some rare omens are used for crafting the best items and very expensive, these are only found in highest level maps
@@ -59,7 +59,7 @@
 </details>
 
 <details>
-<summary><b>Delirium</b></summary>
+<summary><b>##Delirium</b></summary>
 
 - Mechanic reward:
     1. Oils used to 'annoint' amulets, or to craft guaranteed mods on jewels, which lets you add a notable passive from the atlas, or special annoint only ones. Each notable uses 3 specific oils in a specific order (you can see what is needed on the passive tree or google). You unlock the bench to annoint by doing the quest line, and it's somewhere you can visit on the atlas.
@@ -72,7 +72,7 @@
 </details>
 
 <details>
-<summary><b>Abyss</b></summary>
+<summary><b>##Abyss</b></summary>
 
 - Mechanic reward:
     1. Desecrated currencies. You use them on items, it then adds a green desecrated mod, you go to the well of souls and you get multiple choices of the modifier you want.
@@ -85,7 +85,7 @@
 </details>
 
 <details>
-<summary><b>Breach</b></summary>
+<summary><b>##Breach</b></summary>
 
 - Mechanic reward:
     1. Wombgifts, to craft currency, neck, ring, belts. Requires hiveblood (get from the mechanic) and 1 wombgift in the tree, there is a crafting tree for each one, unlocking points by crafting more of them. Would recommend to focus on currency first then necks > rings.
@@ -96,7 +96,7 @@
 </details>
 
 <details>
-<summary><b>Vaal Temple</b></summary>
+<summary><b>##Vaal Temple</b></summary>
 
 - Mechanic reward:
     1. Boss farming for very rare, expensive supports.
@@ -107,7 +107,7 @@
 </details>
 
 <details>
-<summary><b>Additional content</b></summary>
+<summary><b>##Additional content</b></summary>
 
 - Essences, monsters drop essence can be used for crafting, can get points to add more mods or corrupt. Not worth outside of start of a league, can just buy
 - Strongboxes, spawn monsters, drop items. Different types have different rewards. Always do Cartographers, can avoid the rest unless you like them tbh. Points on tree to be able to add more mods with exalted orbs
