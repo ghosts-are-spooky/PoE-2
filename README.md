@@ -16,14 +16,26 @@ Installable program used to simulate your character stats, trees, gear etc. Grea
 [Download latest version](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/releases)<br>
 [Github Repo](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2)
 
+## PoB to .build file
+
+Web app to create build files from PoB link: https://chesler410.github.io/poe2-build-forge/
+
 
 ## Exiled Exchange 2
 
-Installable program with a few useful features including good item pricechecking and mappable hotkeys for actions like go to hideout.
+Installable program with a few useful features including good item pricechecking, mappable hotkeys for actions like go to hideout, store regex  with 1 click stash search.
 
 [Download latest version](https://kvan7.github.io/Exiled-Exchange-2/download)
 
- ## PoE 2 Wiki 
+## PoE Overlay 2
+
+Installable program similar to Exiled Exchange. Price checker works differently (I prefer exiled exchange). Has a campaign overlay that auto shows. Market price, service board, xp tracker.
+
+[Download without overwolf](https://link.poeoverlay.com/download-poe-overlay-ii-standalone)
+[Main Site](https://www.poeoverlay.com/)
+
+
+## PoE 2 Wiki 
 
 The games wiki, self explanatory 
 

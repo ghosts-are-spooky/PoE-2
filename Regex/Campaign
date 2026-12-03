@@ -1,0 +1,12 @@
+Varashta:
+"\d+% i.+mov|^\+.*ion skills$"
+"\d+% i.+mov|^\+.*ills$|o sp|ht ra"
+
+Qual / Sockets
+"y: \+|ts: S"
+
+Phys weps
+"\d+% i.+mov|ph.*da|\d (co|f|l).+da|ck spe"
+
+Caster / minion: 
+"skills|spell skills|movement|increased spirit|quality"

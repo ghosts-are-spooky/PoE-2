@@ -1,0 +1,7 @@
+Breach unique - 5 rare monsters, 5-10% inc pack
+"([5-5]|\d\d\d?)\(.*wh" "^breache.*([5-9]|1[0-5])\([^)]*\)% i"
+
+
+100+ waystone quant: 		
+"p c.*[1-9]..%"
+"p c.*[1-9][0-9].%"
